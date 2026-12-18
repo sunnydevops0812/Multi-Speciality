@@ -1,0 +1,12 @@
+// Cloudflare Workers — static assets only. `npm run deploy` builds and uploads dist/.
+// To use the hospital's own domain later, add:  "routes": [{ "pattern": "www.example.com", "custom_domain": true }]
+{
+  "name": "premkumar-hospital-demo",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

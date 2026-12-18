@@ -1,0 +1,30 @@
+{
+  "name": "premkumar-multispeciality-hospital",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-page, multi-language hospital website (demo: Premkumar Multi-Speciality Hospital). Content lives in src/data/site.json.",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "node scripts/build.mjs",
+    "preview": "vite preview",
+    "deploy": "node scripts/build.mjs && wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0",
+    "wrangler": "^4.20.0"
+  }
+}

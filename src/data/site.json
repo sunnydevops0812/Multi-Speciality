@@ -1,0 +1,327 @@
+{
+  "_comment": "Everything on the website comes from this file. Unknown values: write PLACEHOLDER — demo mode shows a dashed box, live mode hides it. Never invent facts.",
+  "isDemo": true,
+  "siteUrl": "https://premkumar-hospital-demo.dailyrideops.workers.dev",
+
+  "hospital": {
+    "name": "Premkumar Multi-Speciality Hospital",
+    "shortName": "Premkumar Hospital",
+    "tagline": "Advanced care, close to home",
+    "intro": "Premkumar Multi-Speciality Hospital brings specialist doctors, 24×7 emergency care, diagnostics and a pharmacy under one roof in Hyderabad — with simple booking and clear guidance at every step.",
+    "yearEstablished": "PLACEHOLDER",
+    "beds": "PLACEHOLDER",
+    "icuBeds": "PLACEHOLDER",
+    "accreditations": ["PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER"],
+    "registrationNo": "PLACEHOLDER"
+  },
+
+  "contact": {
+    "phone": "+91 74166 19321",
+    "emergencyPhone": "+91 74166 19321",
+    "whatsapp": "917416619321",
+    "email": "PLACEHOLDER",
+    "careersEmail": "PLACEHOLDER"
+  },
+
+  "social": { "facebook": "PLACEHOLDER", "instagram": "PLACEHOLDER", "youtube": "PLACEHOLDER", "googleReviews": "PLACEHOLDER" },
+
+  "branches": [
+    {
+      "id": "madhapur",
+      "name": "Madhapur — Main Hospital",
+      "area": "Madhapur",
+      "address": "PLACEHOLDER",
+      "phone": "+91 74166 19321",
+      "kind": "Main hospital · 24×7 emergency · ICU · surgery · diagnostics",
+      "emergency": true,
+      "timings": [
+        { "days": "Emergency: Daily", "hours": "24 hours" },
+        { "days": "OPD: Mon – Sat", "hours": "8:00 AM – 8:00 PM" },
+        { "days": "OPD: Sunday", "hours": "9:00 AM – 1:00 PM" }
+      ]
+    },
+    {
+      "id": "kukatpally",
+      "name": "Kukatpally — Clinic & Diagnostics",
+      "area": "Kukatpally",
+      "address": "PLACEHOLDER",
+      "phone": "+91 74166 19321",
+      "kind": "Specialist OPD · lab · X-ray · pharmacy",
+      "emergency": false,
+      "timings": [
+        { "days": "Mon – Sat", "hours": "8:00 AM – 9:00 PM" },
+        { "days": "Sunday", "hours": "9:00 AM – 1:00 PM" }
+      ]
+    },
+    {
+      "id": "dilsukhnagar",
+      "name": "Dilsukhnagar — Clinic & Diagnostics",
+      "area": "Dilsukhnagar",
+      "address": "PLACEHOLDER",
+      "phone": "+91 74166 19321",
+      "kind": "Specialist OPD · lab · pharmacy",
+      "emergency": false,
+      "timings": [
+        { "days": "Mon – Sat", "hours": "8:00 AM – 9:00 PM" },
+        { "days": "Sunday", "hours": "Closed" }
+      ]
+    }
+  ],
+
+  "departments": [
+    {
+      "slug": "emergency", "icon": "siren", "hue": 355,
+      "name": "Emergency & Trauma Care", "te": "అత్యవసర & ట్రామా కేర్", "hi": "आपातकालीन एवं ट्रॉमा केयर",
+      "short": "Round-the-clock emergency team for accidents, chest pain, strokes and critical illness.",
+      "about": "The emergency department is open 24 hours a day, every day. Patients are assessed on arrival and treated in order of medical urgency, with quick access to the ICU, operation theatres, imaging and the lab.",
+      "conditions": ["Road traffic accidents & injuries", "Chest pain", "Stroke symptoms", "Breathing difficulty", "Poisoning & bites", "High fever with drowsiness"],
+      "treatments": ["Triage & resuscitation", "Trauma care", "Emergency imaging", "Minor procedures & suturing", "ICU admission", "Ambulance coordination"]
+    },
+    {
+      "slug": "cardiology", "icon": "heart-pulse", "hue": 350,
+      "name": "Cardiology", "te": "కార్డియాలజీ (గుండె వైద్యం)", "hi": "हृदय रोग (कार्डियोलॉजी)",
+      "short": "Diagnosis and treatment of heart conditions, from check-ups to interventions.",
+      "about": "Our cardiology team looks after the heart and blood vessels — from routine heart check-ups and ECGs to the management of heart attacks, heart failure and rhythm problems.",
+      "conditions": ["Chest pain & angina", "Heart attack", "High blood pressure", "Heart failure", "Irregular heartbeat", "High cholesterol"],
+      "treatments": ["ECG & 2D Echo", "Treadmill test (TMT)", "Holter monitoring", "Angiography", "Angioplasty", "Pacemaker care"]
+    },
+    {
+      "slug": "neurology", "icon": "brain", "hue": 265,
+      "name": "Neurology & Neurosurgery", "te": "న్యూరాలజీ & న్యూరోసర్జరీ", "hi": "न्यूरोलॉजी एवं न्यूरोसर्जरी",
+      "short": "Care for the brain, spine and nerves — stroke, epilepsy, headaches and more.",
+      "about": "The neurosciences team treats conditions of the brain, spinal cord and nerves, including stroke care, seizures, chronic headaches, nerve pain and spine problems.",
+      "conditions": ["Stroke", "Epilepsy & seizures", "Migraine & headaches", "Back & neck pain", "Parkinson's disease", "Nerve weakness & numbness"],
+      "treatments": ["EEG", "Nerve conduction study", "Stroke management", "Spine surgery", "Head injury care", "Neuro rehabilitation"]
+    },
+    {
+      "slug": "orthopaedics", "icon": "bone", "hue": 30,
+      "name": "Orthopaedics & Joint Replacement", "te": "ఆర్థోపెడిక్స్ (ఎముకలు & కీళ్లు)", "hi": "हड्डी एवं जोड़ रोग (ऑर्थोपेडिक्स)",
+      "short": "Bones, joints and sports injuries — fractures, arthritis and joint replacement.",
+      "about": "The orthopaedics team treats fractures, joint pain, arthritis, sports injuries and spine problems, with physiotherapy support from the first visit to recovery.",
+      "conditions": ["Fractures", "Knee & hip arthritis", "Sports injuries", "Back pain", "Frozen shoulder", "Osteoporosis"],
+      "treatments": ["Fracture fixation", "Knee replacement", "Hip replacement", "Arthroscopy", "Physiotherapy", "Plaster & splinting"]
+    },
+    {
+      "slug": "obstetrics-gynaecology", "icon": "mother", "hue": 320,
+      "name": "Obstetrics & Gynaecology", "te": "ప్రసూతి & స్త్రీ వైద్యం", "hi": "प्रसूति एवं स्त्री रोग",
+      "short": "Pregnancy care, safe delivery and women's health at every age.",
+      "about": "From the first pregnancy test to delivery and beyond, the women's health team provides antenatal care, normal and caesarean deliveries, and treatment for gynaecological conditions.",
+      "conditions": ["Pregnancy care", "High-risk pregnancy", "Irregular periods", "PCOS", "Fibroids", "Menopause"],
+      "treatments": ["Antenatal check-ups", "Normal delivery", "Caesarean delivery", "Laparoscopic gynaecology surgery", "Pap smear", "Family planning"]
+    },
+    {
+      "slug": "paediatrics", "icon": "baby", "hue": 200,
+      "name": "Paediatrics & Neonatology", "te": "పిల్లల వైద్యం & నవజాత శిశు సంరక్షణ", "hi": "शिशु एवं बाल रोग",
+      "short": "Gentle care for newborns, children and teenagers, including vaccinations.",
+      "about": "Our child-health team cares for newborns, infants, children and teenagers — growth checks, vaccinations, common illnesses and newborn care.",
+      "conditions": ["Fever & infections", "Newborn jaundice", "Asthma & allergies", "Diarrhoea & dehydration", "Growth concerns", "Developmental delays"],
+      "treatments": ["Vaccinations", "Newborn care", "Growth & development checks", "Nebulisation", "Paediatric admission", "Nutrition advice"]
+    },
+    {
+      "slug": "general-medicine", "icon": "stethoscope", "hue": 215,
+      "name": "General & Internal Medicine", "te": "జనరల్ మెడిసిన్", "hi": "जनरल मेडिसिन",
+      "short": "Your first stop for fever, diabetes, BP, thyroid and everyday health problems.",
+      "about": "Internal medicine specialists diagnose and manage adult illnesses — infections, diabetes, blood pressure, thyroid problems — and guide you to the right specialist when needed.",
+      "conditions": ["Fever & infections", "Diabetes", "High blood pressure", "Thyroid problems", "Dengue & malaria", "Fatigue & weakness"],
+      "treatments": ["Consultation & diagnosis", "Chronic disease management", "Preventive check-ups", "Vaccinations for adults", "Inpatient care", "Lifestyle advice"]
+    },
+    {
+      "slug": "general-surgery", "icon": "scalpel", "hue": 175,
+      "name": "General & Laparoscopic Surgery", "te": "జనరల్ & లాపరోస్కోపిక్ సర్జరీ", "hi": "जनरल एवं लेप्रोस्कोपिक सर्जरी",
+      "short": "Keyhole and open surgery for hernia, gallbladder, appendix and more.",
+      "about": "The surgical team performs planned and emergency operations, using keyhole (laparoscopic) techniques where suitable for smaller cuts and quicker recovery.",
+      "conditions": ["Hernia", "Gallbladder stones", "Appendicitis", "Piles & fissures", "Lumps & cysts", "Wounds & abscesses"],
+      "treatments": ["Laparoscopic hernia repair", "Gallbladder removal", "Appendix surgery", "Piles treatment", "Day-care procedures", "Wound care"]
+    },
+    {
+      "slug": "nephrology-urology", "icon": "kidney", "hue": 190,
+      "name": "Nephrology & Urology", "te": "కిడ్నీ & మూత్రనాళ వైద్యం", "hi": "किडनी एवं मूत्र रोग",
+      "short": "Kidney care, dialysis, kidney stones and prostate problems.",
+      "about": "Kidney specialists and urologists work together on kidney disease, dialysis, kidney stones, urinary infections and prostate conditions.",
+      "conditions": ["Kidney stones", "Chronic kidney disease", "Urinary infections", "Prostate enlargement", "Blood in urine", "Kidney failure"],
+      "treatments": ["Dialysis", "Stone removal", "Prostate treatment", "Kidney function tests", "Ultrasound KUB", "Catheter care"]
+    },
+    {
+      "slug": "gastroenterology", "icon": "stomach", "hue": 140,
+      "name": "Gastroenterology", "te": "జీర్ణకోశ వైద్యం (గ్యాస్ట్రో)", "hi": "पेट एवं पाचन रोग (गैस्ट्रो)",
+      "short": "Stomach, liver and digestive care — acidity, liver disease, endoscopy.",
+      "about": "The gastroenterology team treats problems of the food pipe, stomach, intestines, liver and pancreas, with endoscopy for diagnosis and treatment.",
+      "conditions": ["Acidity & GERD", "Fatty liver", "Jaundice", "Ulcers", "Constipation & IBS", "Pancreatitis"],
+      "treatments": ["Endoscopy", "Colonoscopy", "Liver function tests", "Ultrasound abdomen", "Diet counselling", "Inpatient care"]
+    },
+    {
+      "slug": "pulmonology", "icon": "lungs", "hue": 205,
+      "name": "Pulmonology", "te": "ఊపిరితిత్తుల వైద్యం", "hi": "फेफड़ा रोग (पल्मोनोलॉजी)",
+      "short": "Asthma, COPD, breathing problems, sleep apnoea and chest infections.",
+      "about": "Chest specialists diagnose and treat lung and breathing conditions, from asthma and COPD to pneumonia and sleep-related breathing problems.",
+      "conditions": ["Asthma", "COPD", "Pneumonia", "Tuberculosis", "Sleep apnoea", "Long-term cough"],
+      "treatments": ["Pulmonary function test", "Chest X-ray & CT", "Nebulisation", "Bronchoscopy", "Sleep study", "Inhaler training"]
+    },
+    {
+      "slug": "ent", "icon": "ear", "hue": 45,
+      "name": "ENT (Ear, Nose & Throat)", "te": "చెవి, ముక్కు, గొంతు (ENT)", "hi": "नाक, कान, गला (ENT)",
+      "short": "Ear, nose, throat and sinus care, including hearing tests.",
+      "about": "ENT specialists treat ear infections, hearing loss, sinus problems, tonsils, voice problems and allergies affecting the nose and throat.",
+      "conditions": ["Ear infections", "Hearing loss", "Sinusitis", "Tonsillitis", "Nose bleeds", "Vertigo"],
+      "treatments": ["Hearing test (audiometry)", "Ear cleaning", "Sinus surgery", "Tonsil surgery", "Nasal endoscopy", "Allergy care"]
+    },
+    {
+      "slug": "dermatology", "icon": "sparkle", "hue": 15,
+      "name": "Dermatology", "te": "చర్మ వైద్యం", "hi": "त्वचा रोग (डर्मेटोलॉजी)",
+      "short": "Skin, hair and nail conditions — acne, allergies, infections and more.",
+      "about": "Dermatologists diagnose and treat conditions of the skin, hair and nails, including allergies, infections, acne and long-term skin diseases.",
+      "conditions": ["Acne", "Skin allergies & eczema", "Fungal infections", "Psoriasis", "Hair fall", "Pigmentation"],
+      "treatments": ["Skin consultation", "Allergy evaluation", "Chemical peels", "Minor skin procedures", "Hair & scalp care", "Nail treatment"]
+    },
+    {
+      "slug": "radiology", "icon": "scan", "hue": 230,
+      "name": "Radiology & Imaging", "te": "రేడియాలజీ & ఇమేజింగ్", "hi": "रेडियोलॉजी एवं इमेजिंग",
+      "short": "X-ray, ultrasound, CT and MRI with quick reports.",
+      "about": "The imaging department supports every speciality with X-ray, ultrasound, CT and MRI scans. Sex determination of the foetus is not done here — it is illegal under the PC & PNDT Act.",
+      "conditions": ["Injury & fracture checks", "Abdominal pain", "Pregnancy scans", "Head & spine imaging", "Chest imaging", "Pre-surgery evaluation"],
+      "treatments": ["Digital X-ray", "Ultrasound", "Colour Doppler", "CT scan", "MRI", "Pregnancy scans"]
+    }
+  ],
+
+  "doctors": [
+    { "id": "cardiology-1", "department": "cardiology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "cardiology-2", "department": "cardiology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "kukatpally", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "neurology-1", "department": "neurology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "orthopaedics-1", "department": "orthopaedics", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "orthopaedics-2", "department": "orthopaedics", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "dilsukhnagar", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "obstetrics-gynaecology-1", "department": "obstetrics-gynaecology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "paediatrics-1", "department": "paediatrics", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "kukatpally", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "general-medicine-1", "department": "general-medicine", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "general-surgery-1", "department": "general-surgery", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "nephrology-urology-1", "department": "nephrology-urology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "gastroenterology-1", "department": "gastroenterology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "dilsukhnagar", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "pulmonology-1", "department": "pulmonology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "kukatpally", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "ent-1", "department": "ent", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "kukatpally", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "dermatology-1", "department": "dermatology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "dilsukhnagar", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "emergency-1", "department": "emergency", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" },
+    { "id": "radiology-1", "department": "radiology", "name": "PLACEHOLDER", "qualification": "PLACEHOLDER", "designation": "PLACEHOLDER", "experienceYears": "PLACEHOLDER", "languages": "PLACEHOLDER", "opd": "PLACEHOLDER", "branch": "madhapur", "photo": "PLACEHOLDER", "regNo": "PLACEHOLDER", "gender": "PLACEHOLDER" }
+  ],
+
+  "packages": [
+    {
+      "id": "basic", "name": "Basic Health Check", "for": "Adults 18+", "icon": "clipboard", "price": "PLACEHOLDER", "fasting": true,
+      "tests": ["Complete blood count (CBC)", "Fasting blood sugar", "Lipid profile", "Kidney function (creatinine, urea)", "Urine routine", "Physician consultation"]
+    },
+    {
+      "id": "comprehensive", "name": "Comprehensive Health Check", "for": "Adults 30+", "icon": "shield", "price": "PLACEHOLDER", "fasting": true, "popular": true,
+      "tests": ["CBC & ESR", "Fasting & post-meal blood sugar", "HbA1c", "Lipid profile", "Liver function test", "Kidney function test", "Thyroid profile (T3, T4, TSH)", "Urine routine", "ECG", "Chest X-ray", "Ultrasound abdomen", "Physician & diet consultation"]
+    },
+    {
+      "id": "heart", "name": "Heart Check", "for": "Adults 35+ or with risk factors", "icon": "heart-pulse", "price": "PLACEHOLDER", "fasting": true,
+      "tests": ["Lipid profile", "Fasting blood sugar", "HbA1c", "ECG", "2D Echo", "Treadmill test (TMT)", "Cardiologist consultation"]
+    },
+    {
+      "id": "diabetes", "name": "Diabetes Check", "for": "People with or at risk of diabetes", "icon": "droplet", "price": "PLACEHOLDER", "fasting": true,
+      "tests": ["Fasting & post-meal blood sugar", "HbA1c", "Kidney function test", "Urine microalbumin", "Lipid profile", "Eye (fundus) check", "Foot check", "Physician & diet consultation"]
+    },
+    {
+      "id": "women", "name": "Women's Wellness", "for": "Women 25+", "icon": "mother", "price": "PLACEHOLDER", "fasting": true,
+      "tests": ["CBC", "Thyroid profile", "Vitamin D & B12", "Fasting blood sugar", "Pap smear", "Breast examination", "Ultrasound pelvis", "Gynaecologist consultation"]
+    },
+    {
+      "id": "senior", "name": "Senior Citizen Check", "for": "Adults 60+", "icon": "user", "price": "PLACEHOLDER", "fasting": true,
+      "tests": ["CBC & ESR", "Blood sugar & HbA1c", "Lipid profile", "Liver & kidney function", "Thyroid profile", "Vitamin D & B12", "ECG & 2D Echo", "Chest X-ray", "Bone density (DEXA)", "Physician consultation"]
+    }
+  ],
+
+  "insurance": {
+    "insurers": ["PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER", "PLACEHOLDER"],
+    "schemes": ["PLACEHOLDER", "PLACEHOLDER"],
+    "corporates": "PLACEHOLDER"
+  },
+
+  "facilities": [
+    { "title": "24×7 Emergency", "icon": "siren", "text": "Emergency team, ambulance coordination and triage round the clock." },
+    { "title": "ICU & NICU", "icon": "heart-pulse", "text": "Intensive care for adults and newborns with continuous monitoring." },
+    { "title": "Modular operation theatres", "icon": "scalpel", "text": "Theatres for planned and emergency surgery, including keyhole surgery." },
+    { "title": "Imaging: X-ray to MRI", "icon": "scan", "text": "Digital X-ray, ultrasound, CT and MRI under one roof." },
+    { "title": "Lab & sample collection", "icon": "flask", "text": "In-house laboratory with sample collection at every branch." },
+    { "title": "24×7 Pharmacy", "icon": "pill", "text": "In-hospital pharmacy open day and night at the main hospital." },
+    { "title": "Dialysis unit", "icon": "kidney", "text": "Dialysis for patients with kidney failure." },
+    { "title": "Physiotherapy & rehab", "icon": "activity", "text": "Recovery support after surgery, injury or stroke." }
+  ],
+
+  "gallery": [],
+
+  "faqs": [
+    { "q": "How do I book an appointment?", "a": "Use the Book Appointment button on any page — choose a branch, department, doctor and time, and your request is sent to us on WhatsApp. You can also call {phone}." },
+    { "q": "Is the emergency department open at night?", "a": "Yes. Emergency care at the main hospital in Madhapur is open 24 hours a day, every day. In an emergency call {emergency} or 108." },
+    { "q": "Do you accept health insurance?", "a": "Please see the Insurance page for the list of insurers and TPAs, or ask our insurance desk on {phone} before your visit." },
+    { "q": "What should I bring to my first visit?", "a": "Bring a photo ID, any previous prescriptions and reports, a list of medicines you take, and your insurance card if you have one." },
+    { "q": "Can I get my lab reports online?", "a": "Ask at the lab counter or on WhatsApp — we will share the reports with you once they are ready." },
+    { "q": "Do you do sex determination in pregnancy scans?", "a": "No. Determining the sex of the foetus is illegal under the PC & PNDT Act and is not done at this hospital." }
+  ],
+
+  "careers": {
+    "openings": [
+      { "title": "PLACEHOLDER", "department": "PLACEHOLDER", "type": "PLACEHOLDER" },
+      { "title": "PLACEHOLDER", "department": "PLACEHOLDER", "type": "PLACEHOLDER" },
+      { "title": "PLACEHOLDER", "department": "PLACEHOLDER", "type": "PLACEHOLDER" }
+    ]
+  },
+
+  "articles": [
+    {
+      "slug": "heart-attack-warning-signs",
+      "title": "Heart attack warning signs: when to call 108",
+      "department": "cardiology",
+      "minutes": 3,
+      "date": "2026-12-01",
+      "reviewedBy": "PLACEHOLDER",
+      "summary": "Chest pain is not the only sign. Knowing the warning signs — and acting fast — saves heart muscle and lives.",
+      "body": [
+        ["p", "During a heart attack, blood flow to part of the heart muscle is blocked. The sooner treatment starts, the more heart muscle can be saved — so recognising the signs early matters."],
+        ["h", "Common warning signs"],
+        ["ul", "Pain, pressure, squeezing or heaviness in the centre of the chest that lasts more than a few minutes or comes and goes", "Pain spreading to one or both arms, the neck, jaw, back or upper stomach", "Shortness of breath, with or without chest discomfort", "Cold sweat, nausea, vomiting or light-headedness"],
+        ["h", "Signs can be different in some people"],
+        ["p", "Women, older adults and people with diabetes may have milder or unusual symptoms such as unexplained tiredness, breathlessness or discomfort in the upper stomach. Take these seriously too."],
+        ["h", "What to do"],
+        ["ul", "Call 108 or our emergency number immediately — do not wait to see if it settles", "Do not drive yourself to the hospital", "Sit down, stay calm and loosen tight clothing", "Take only medicines a doctor has advised for such an emergency"],
+        ["p", "Regular check-ups help find and control risk factors such as high blood pressure, diabetes and high cholesterol before they cause a problem."]
+      ]
+    },
+    {
+      "slug": "preventive-health-check-guide",
+      "title": "Preventive health check-ups: who needs one and what is checked",
+      "department": "general-medicine",
+      "minutes": 4,
+      "date": "2026-11-20",
+      "reviewedBy": "PLACEHOLDER",
+      "summary": "Many conditions like diabetes and high blood pressure cause no symptoms at first. A check-up can find them early.",
+      "body": [
+        ["p", "A preventive health check is a set of tests and a consultation done when you feel well. Its purpose is to find health problems early, when they are easier to treat."],
+        ["h", "Who should get one?"],
+        ["ul", "Adults above 30, at least once a year or as advised by your doctor", "People with a family history of diabetes, heart disease or cancer", "People who smoke, have long working hours, or little physical activity", "Anyone already treated for diabetes, BP or thyroid problems, for follow-up"],
+        ["h", "What is usually checked?"],
+        ["ul", "Blood counts, blood sugar and HbA1c", "Cholesterol (lipid profile)", "Liver, kidney and thyroid function", "ECG, and imaging such as chest X-ray or ultrasound in wider packages"],
+        ["h", "How to prepare"],
+        ["ul", "Most packages need 10–12 hours of fasting — water is allowed", "Bring your previous reports and the list of medicines you take", "Wear comfortable clothes for the ECG and scans"],
+        ["p", "After the tests, a doctor explains the results and the next steps. Ask us which package suits your age and history."]
+      ]
+    },
+    {
+      "slug": "dengue-warning-signs",
+      "title": "Dengue fever: warning signs that need hospital care",
+      "department": "general-medicine",
+      "minutes": 3,
+      "date": "2026-11-05",
+      "reviewedBy": "PLACEHOLDER",
+      "summary": "Most people with dengue recover at home, but some develop severe dengue. These are the signs to watch for.",
+      "body": [
+        ["p", "Dengue is a viral infection spread by mosquitoes. It usually causes high fever, headache, pain behind the eyes, body and joint pain and sometimes a rash."],
+        ["h", "Warning signs — go to a hospital right away"],
+        ["ul", "Severe stomach pain", "Vomiting again and again", "Bleeding from the gums or nose, or blood in vomit or stools", "Fast breathing, restlessness, extreme tiredness or drowsiness", "Very little urine"],
+        ["p", "These signs often appear around the time the fever comes down, so keep watching even when the fever settles."],
+        ["h", "At home"],
+        ["ul", "Rest and drink plenty of fluids", "Use only medicines your doctor advises for fever — avoid painkillers such as ibuprofen or aspirin unless a doctor says so", "Get the blood tests your doctor asks for"],
+        ["h", "Prevention"],
+        ["ul", "Remove standing water around the house every week", "Use mosquito nets, repellents and full-sleeve clothing"]
+      ]
+    }
+  ]
+}
